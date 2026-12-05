@@ -2546,6 +2546,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-o9dJ6@xrossstars-watcher
+DTSTAMP:20261205T141445Z
+SEQUENCE:0
+DTSTART:20261212T020000Z
+DTEND:20261212T060000Z
+SUMMARY:MINT カジュアル大会
+DESCRIPTION:会場: オフライン / ミント沖縄店\n主催: ミント
+ 沖縄店\n参加費: 1人　　1packご購入\n定員: 16人\nエント
+ リー期間: 2026/12/05(土) 18:00 〜\n\nhttps://tonamel.com/competition
+ /o9dJ6
+URL:https://tonamel.com/competition/o9dJ6
+LOCATION:ミント沖縄店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-Y4lin@xrossstars-watcher
 DTSTAMP:20261117T142003Z
 SEQUENCE:0
@@ -2707,15 +2723,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tonamel-oZO62@xrossstars-watcher
 DTSTAMP:20261102T132616Z
-SEQUENCE:88
+SEQUENCE:89
 DTSTART:20261213T050000Z
 DTEND:20261213T090000Z
 SUMMARY:第15回　火蝶杯（かちょうはい）
-DESCRIPTION:会場: オフライン / ドラグーン博多店\n主催: 火
- 蝶杯（公認オーガナイザーイベント）\n参加費: 500円 / 1
- 人（決済は当日会場で支払いになります）\n定員: 48人\n
- エントリー期間: 2026/11/02(月) 14:00 〜\n\nhttps://tonamel.com/co
- mpetition/oZO62
+DESCRIPTION:会場: オフライン / ドラグーン博多店\n主催: イ
+ ベント）\n参加費: 500円 / 1人（決済は当日会場で支払い
+ になります）\n定員: 48人\nエントリー期間: 2026/11/02(月) 
+ 14:00 〜\n\nhttps://tonamel.com/competition/oZO62
 URL:https://tonamel.com/competition/oZO62
 LOCATION:ドラグーン博多店
 STATUS:CONFIRMED
@@ -2876,6 +2891,22 @@ DESCRIPTION:会場: オフライン\n主催: Japan TCG Center吉祥寺駅
  ://tonamel.com/competition/UmmZh
 URL:https://tonamel.com/competition/UmmZh
 LOCATION:オフライン
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-qN2s5@xrossstars-watcher
+DTSTAMP:20261205T141445Z
+SEQUENCE:0
+DTSTART:20270110T020000Z
+DTEND:20270110T060000Z
+SUMMARY:藤沢杯（クロスタ制限杯）
+DESCRIPTION:会場: オフライン / TSUTAYA Trading Card 戸塚\n主催: 
+ 藤沢杯（クロスタ制限杯）\n参加費: 500円\n定員: 32人\n
+ エントリー期間: 2026/12/05(土) 05:00 〜\n\nhttps://tonamel.com/co
+ mpetition/qN2s5
+URL:https://tonamel.com/competition/qN2s5
+LOCATION:TSUTAYA Trading Card 戸塚
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
