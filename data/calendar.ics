@@ -2739,15 +2739,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tonamel-oZO62@xrossstars-watcher
 DTSTAMP:20261102T132616Z
-SEQUENCE:100
+SEQUENCE:101
 DTSTART:20261213T050000Z
 DTEND:20261213T090000Z
 SUMMARY:第15回　火蝶杯（かちょうはい）
-DESCRIPTION:会場: オフライン / ドラグーン博多店\n主催: 火
- 蝶杯（公認オーガナイザーイベント）\n参加費: 500円 / 1
- 人（決済は当日会場で支払いになります）\n定員: 48人\n
- エントリー期間: 2026/11/02(月) 14:00 〜\n\nhttps://tonamel.com/co
- mpetition/oZO62
+DESCRIPTION:会場: オフライン / ドラグーン博多店\n主催: イ
+ ベント）\n参加費: 500円 / 1人（決済は当日会場で支払い
+ になります）\n定員: 48人\nエントリー期間: 2026/11/02(月) 
+ 14:00 〜\n\nhttps://tonamel.com/competition/oZO62
 URL:https://tonamel.com/competition/oZO62
 LOCATION:ドラグーン博多店
 STATUS:CONFIRMED
@@ -2956,6 +2955,21 @@ DESCRIPTION:会場: オフライン / レプトントレカ海田店\n主
  tition/5ztdR
 URL:https://tonamel.com/competition/5ztdR
 LOCATION:レプトントレカ海田店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-QMyrP@xrossstars-watcher
+DTSTAMP:20261211T215625Z
+SEQUENCE:0
+DTSTART:20270103T034000Z
+DTEND:20270103T074000Z
+SUMMARY:第2回 しのぺん杯
+DESCRIPTION:会場: オフライン / ホビーショップShelly\n主催: 
+ しのぺん杯\n参加費: 1000円\n定員: 32人\nエントリー期間:
+  2026/12/11(金) 18:00 〜\n\nhttps://tonamel.com/competition/QMyrP
+URL:https://tonamel.com/competition/QMyrP
+LOCATION:ホビーショップShelly
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
