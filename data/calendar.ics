@@ -2739,14 +2739,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tonamel-oZO62@xrossstars-watcher
 DTSTAMP:20261102T132616Z
-SEQUENCE:101
+SEQUENCE:102
 DTSTART:20261213T050000Z
 DTEND:20261213T090000Z
 SUMMARY:第15回　火蝶杯（かちょうはい）
-DESCRIPTION:会場: オフライン / ドラグーン博多店\n主催: イ
- ベント）\n参加費: 500円 / 1人（決済は当日会場で支払い
- になります）\n定員: 48人\nエントリー期間: 2026/11/02(月) 
- 14:00 〜\n\nhttps://tonamel.com/competition/oZO62
+DESCRIPTION:会場: オフライン / ドラグーン博多店\n主催: 火
+ 蝶杯（公認オーガナイザーイベント）\n参加費: 500円 / 1
+ 人（決済は当日会場で支払いになります）\n定員: 48人\n
+ エントリー期間: 2026/11/02(月) 14:00 〜\n\nhttps://tonamel.com/co
+ mpetition/oZO62
 URL:https://tonamel.com/competition/oZO62
 LOCATION:ドラグーン博多店
 STATUS:CONFIRMED
@@ -2845,6 +2846,21 @@ DESCRIPTION:会場: オフライン / トレーディングカードショ
  日) 21:00 〜\n\nhttps://tonamel.com/competition/5wRQR
 URL:https://tonamel.com/competition/5wRQR
 LOCATION:トレーディングカードショップ193 秋葉原店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-SEFlU@xrossstars-watcher
+DTSTAMP:20261212T121956Z
+SEQUENCE:0
+DTSTART:20261219T093000Z
+DTEND:20261219T133000Z
+SUMMARY:MINT OKINAWA CUP #4
+DESCRIPTION:会場: オフライン / ミント沖縄店\n主催: ミント
+ 沖縄店\n参加費: 1人　　500円\n定員: 16人\nエントリー期
+ 間: 2026/12/03(木) 18:00 〜\n\nhttps://tonamel.com/competition/SEFlU
+URL:https://tonamel.com/competition/SEFlU
+LOCATION:ミント沖縄店
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
