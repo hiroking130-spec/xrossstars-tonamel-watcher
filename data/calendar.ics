@@ -3054,12 +3054,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tonamel-qN2s5@xrossstars-watcher
 DTSTAMP:20261205T141445Z
-SEQUENCE:1
+SEQUENCE:2
 DTSTART:20270110T020000Z
 DTEND:20270110T060000Z
 SUMMARY:第3回 藤沢杯（クロスタ制限杯）
 DESCRIPTION:会場: オフライン / TSUTAYA Trading Card 戸塚\n主催: 
- 藤沢杯（クロスタ制限杯）\n参加費: 500円\n定員: 32人\n
+ 藤沢杯（クロスタ制限杯）\n参加費: 500円\n定員: 42人\n
  エントリー期間: 2026/12/05(土) 05:00 〜\n\nhttps://tonamel.com/co
  mpetition/qN2s5
 URL:https://tonamel.com/competition/qN2s5
@@ -3349,6 +3349,22 @@ DESCRIPTION:会場: オフライン / コーギーアール名古屋店\n
  mpetition/SD0pM
 URL:https://tonamel.com/competition/SD0pM
 LOCATION:コーギーアール名古屋店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-ZpX25@xrossstars-watcher
+DTSTAMP:20261222T175922Z
+SEQUENCE:0
+DTSTART:20270403T030000Z
+DTEND:20270403T070000Z
+SUMMARY:達神杯
+DESCRIPTION:会場: オフライン / ブックマーケット　高岡店\
+ n主催: 富山クロスタ部\n参加費: （下記詳細）\n定員: 32
+ 人\nエントリー期間: 2026/12/10(木) 13:00 〜\n\nhttps://tonamel.c
+ om/competition/ZpX25
+URL:https://tonamel.com/competition/ZpX25
+LOCATION:ブックマーケット　高岡店
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
